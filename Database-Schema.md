@@ -4,17 +4,18 @@ Welcome to the pinCollage wiki!
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
+| `first_name`      | string    | not null, indexed         |
+| `last_name`       | string    | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `follower_id`     | integer   | indexed, unique           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-* index on `username, unique: true`
+* index on `first_name`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `follower_id` reference to `user`
+* `follower_id` reference to `users`
 
 ## boards
 | column name    | data type | details               |
@@ -30,26 +31,24 @@ Welcome to the pinCollage wiki!
 * index on `name`
 * index on `category_id`
 * index on `user_id`
-* `category_id` reference to `category`
-* `cover_id` reference to `pin`
-* `user_id` reference to `user
+* `category_id` reference to `categories`
+* `cover_id` reference to `pins`
+* `user_id` reference to `users`
 
 ## pins
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `details`    | string    | not null, indexed     |
+| `details`    | string    | not null              |
 | `link`       | string    | not null              |
 | `user_id`    | integer   | not null, indexed     |
 | `board_id`   | integer   | not null, indexed     |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
-* index on `details`
 * index on `user_id`
 * index on `board_id`
-* index on author_id
-* `user_id` references `users`
-* `board_id` references `board`
+* `user_id` reference to `users`
+* `board_id` reference to `boards`
 
 ## comments
 | column name  | data type | details               |
@@ -60,8 +59,12 @@ Welcome to the pinCollage wiki!
 | `user_id`    | integer   | not null, indexed     |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
+* index on `pin_id`
+* index on `user_id`
+* `pin_id` reference to `pins`
+* `user_id` reference to `users`
 
-## category
+## categories
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
@@ -80,14 +83,5 @@ Welcome to the pinCollage wiki!
 | `updated_at` | datetime  | not null              |
 * index on `board_id`
 * index on `pin_id`
-* `board_id` reference to `board`
-* `pin_id` reference to `pin`
-
-## user_profiles
-
-## follows
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `details`    | string    | not null, indexed     |
-| `link`       | string    | not null              |
+* `board_id` reference to `boards`
+* `pin_id` reference to `pins`
