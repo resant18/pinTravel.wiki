@@ -16,6 +16,15 @@
 * index on `session_token, unique: true`
 * `follower_id` reference to `users`
 
+## categories
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `name`       | string    | not null, indexed     |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+* index on `name`
+
 ## boards
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -49,6 +58,19 @@
 * `user_id` reference to `users`
 * `board_id` reference to `boards`
 
+## boards_pins
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `board_id`   | integer   | not null, indexed     |
+| `pin_id`     | integer   | not null, indexed     |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+* index on `board_id`
+* index on `pin_id`
+* `board_id` reference to `boards`
+* `pin_id` reference to `pins`
+
 ## comments
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -63,24 +85,16 @@
 * `pin_id` reference to `pins`
 * `user_id` reference to `users`
 
-## categories
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `name`       | string    | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-* index on `name`
-
-## boards_pins
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `board_id`   | integer   | not null, indexed     |
-| `pin_id`     | integer   | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-* index on `board_id`
-* index on `pin_id`
-* `board_id` reference to `boards`
-* `pin_id` reference to `pins`
+## user_follows
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| `id`           | integer   | not null, primary key |
+| `user_id`      | integer   | not null, indexed     |
+| `follower_id`  | integer   | not null, indexed     |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
+* index on `user_id`
+* index on `follower_id`
+* uniquesness scope for `user_id` and the `follower_id`
+* `user_id` reference to `users`
+* `follower_id` reference to `users`
