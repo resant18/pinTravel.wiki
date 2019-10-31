@@ -54,9 +54,11 @@ entities: {
       loading: true/false
   },
   errors: {
-      login: ["Invalid username and/or password"],
-      addpin: ["Pin has already been added to board!"]
+      auth: ["Invalid username and/or password"],
+      pin: ["Pin has already been added to board!"]
   },
-  session: { currentUserId: 1 }
+  session: { 
+      currentUserId: 1 
+  }
 }
 ```
