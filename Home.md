@@ -1,5 +1,5 @@
 Welcome to the pinCollage wiki!
 pinCollage Live
 * [MVP List](#)
-* [Schema](schema)
+* [Schema](Database Schema)
 * [Sample State](state)
