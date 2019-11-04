@@ -6,11 +6,12 @@
 | `email`           | string    | not null, indexed, unique |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
-| `password_digest` | string    | not null                  |
+| `password_digest` | string    | not null, indexed, unique |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true`
+* index on `password_digest, unique: true`
 * index on `session_token, unique: true`
 
 ## categories
