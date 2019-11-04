@@ -10,28 +10,28 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 **When not logged in:**
 
-* `**/**`
+* **`/`**
     * `FormContainer`
         * `Splash`
         * `SessionForm (sign_up)`
-* `**/login**`
+* **`/login`**
     * `FormContainer`
         * `Splash`
         * `SessionForm (log_in)`
 
-* `**/signup**`
+* **`/signup`**
     * `FormContainer`
         * `Splash`
         * `SessionForm (sign_up)`
       
 **When logged in:**
 
-* `**/**`
+* **`/`**
     * `IdeasFeed`
         * `IdeaIndex`
             * `IdeaIndexItem`
 
-* `**/users/user_id**`
+* **`/users/user_id`**
     * `UserProfileContainer`
         * `UserProfileHeaderWrapper`
             * `Toolbar`
@@ -40,7 +40,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
             * `BoardIndex`
                 * `BoardIndexItem`
 
-* `***users/user_id/pins***`
+* **`users/user_id/pins`**
     * `UserProfileContainer`
         * `UserProfileHeaderWrapper`
             * `Toolbar`
@@ -49,7 +49,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
             * `PinIndex`
                 * `PinIndexItem`
 
-* `***/users/user_id/board_name***`
+* **`/users/user_id/board_name`**
     * `UserProfileContainer`
         * `UserProfileHeaderWrapper`
             * `Toolbar`
@@ -61,7 +61,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
                     * `PinIndex`
                         * `PinIndexItem`
 
-* `***/pin/:id***`
+* **`/pin/:id`**
     * `PinFormContainer`
         * `PinFormDetail`
             * `PinFormHeader`
