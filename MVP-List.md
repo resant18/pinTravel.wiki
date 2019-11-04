@@ -24,6 +24,7 @@ MVP List
 
 Bonus: 
 * Gmail User Authentication
+* Add to Map
 * Notifications
 * Private Boards
 * Likes
