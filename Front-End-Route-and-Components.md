@@ -23,9 +23,15 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `FormContainer`
         * `Splash`
         * `SessionForm (sign_up)`
-      
-**When logged in:**
 
+
+**When logged in:**
+ * `UserProfileContainer`
+        * `UserProfileHeaderWrapper`
+            * `Toolbar`
+            * `UserProfileBio`
+
+**When logged in and not logged in:**
 * **`/`**
     * `IdeasFeed`
         * `IdeaIndex`
