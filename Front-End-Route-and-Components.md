@@ -56,16 +56,19 @@ The following routes, defined in `App`, will render components between `NavBar` 
             * `UserProfileBio`
             * `TabList`
             * `BoardContainer`
-                * `Toolbar`
                 * `BoardHeader`
                     * `PinIndex`
                         * `PinIndexItem`
+        * `MapContainer`
+            * `Map`
 
 * **`/pin/:id`**
     * `PinFormContainer`
         * `PinFormDetail`
             * `PinFormHeader`
             * `PinForm`
+    * `MapContainer`
+        * `Map`
     * `RelatedPinsContainer`
         * `RelatedPinsIndex`
             * `RelatedPinsItem`
