@@ -5,6 +5,7 @@ pinCollage, is a social media web that is designed to enable saving and discover
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating boards & pins)
+* Render error message when user failed to login or signup
 2. **Profile (11/07/2019, 2 days)**
 * View profile, when user is logged in
 3. **Boards (11/09/2019, 2 days)**
