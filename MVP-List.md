@@ -13,13 +13,17 @@ pinCollage, is a social media web that is designed to enable saving and discover
 * Logged in users can edit existing boards
 4. **Pins (11/11/2019, 2 days)**
 * Logged in users can add pin to Board
-
+5. **Add Place to Map (14/11/2019, 3 days)**
+* Logged in users can add place to map
+6. **Discover Feed on Home Page (16/11/2019, 2 days)**
+* Add Ideas Feed on Home Page
+7. **Create production Readme (17/11/2019, 1 day)**
 
 
 MVP List
 * Profile
 * Boards and Pins
-* Follows
+* Add to Map
 * Discover Feed on Home Page
 
 Bonus: 
