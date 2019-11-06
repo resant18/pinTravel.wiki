@@ -59,7 +59,7 @@ entities: {
       pin: ["Pin has already been added to board!"]
   },
   session: { 
-      currentUserId: 1 
+      id: 1 
   }
 }
 ```
