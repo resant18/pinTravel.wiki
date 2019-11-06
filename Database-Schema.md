@@ -29,7 +29,7 @@
 | `id`           | integer   | not null, primary key |
 | `name`         | string    | not null, indexed     |
 | `category_id`  | integer   | not null, indexed     |
-| `cover_id`     | integer   | null                  |
+| `cover_id`     | integer   |                       |
 | `secret`       | boolean   | not null              |
 | `user_id`      | integer   | not null, indexed     |
 | `created_at`   | datetime  | not null              |
