@@ -45,7 +45,8 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `details`    | string    | not null              |
+| `title`      | string    |                       |
+| `details`    | string    |                       |
 | `link`       | string    | not null              |
 | `user_id`    | integer   | not null, indexed     |
 | `board_id`   | integer   | not null, indexed     |
