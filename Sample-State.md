@@ -51,7 +51,8 @@ entities: {
         }
     },
   ui: {
-      loading: true/false
+      loading: true/false,
+      modal : 'signup'
   },
   errors: {
       auth: ["Invalid username and/or password"],
