@@ -1,5 +1,5 @@
-Welcome to the pinCollage wiki!
-pinCollage Live
+Welcome to the pinTravel wiki!
+pinTravel Live
 * [MVP List](MVP-List)
 * [Schema](Database-Schema)
 * [Sample State](Sample-State)
