@@ -3,9 +3,9 @@ entities: {
     users: {
         1: {id: 1,
             email: "mariko@gmail.com", 
-            firstName: "mariko",
-            boardIds: [1],
+            firstName: "mariko",            
             lastName: "kai",
+            boardIds: [1],
             followUserIds: [2]
         },
         2: {id: 2,
