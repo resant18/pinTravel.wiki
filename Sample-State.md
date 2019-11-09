@@ -39,13 +39,19 @@ entities: {
     pins: {
         1: {
             id: 1, 
+            name: "Cheap Plane Tickets"
             details: "Halloween pumpkin craft",
+            lat: -1331.7123618,
+            lng: -3213.4232,
             boardId: 1,
-            userId: 1,
+            userId: [1],
            }
         2: {
             id: 2, 
-            name: "Mantel decor",
+            name: "Travel Guide",
+            details: "Travel Guide to Europe",
+            lat: -3120.0212,
+            lng: -3123.421,
             boardId: 2,
             userId: [1, 2] 
         }
