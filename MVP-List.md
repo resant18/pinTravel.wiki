@@ -1,6 +1,6 @@
 pinCollage, is a social media web that is designed to enable saving and discovery of information on the World Wide Web using images and, on a smaller scale, GIFs and videos.
 
-1. **Hosting on Heroku (11/15/2019)**
+1. **Hosting on Heroku (11/08/2019)**
 2. **New account creation, login, and guest/demo login (11/05/2019, 2 days)**
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
@@ -24,7 +24,7 @@ pinCollage, is a social media web that is designed to enable saving and discover
 MVP List
 * Profile
 * Boards and Pins
-* Add to Map
+* Add Pin to Map
 * Discover Feed on Home Page
 
 Bonus: 
