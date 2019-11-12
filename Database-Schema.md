@@ -4,6 +4,7 @@
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
+| `username`        | string    | not null, indexed, unique |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    |                           |
 | `password_digest` | string    | not null, indexed, unique |
@@ -11,6 +12,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true`
+* index on `username, unique: true`
 * index on `password_digest, unique: true`
 * index on `session_token, unique: true`
 
@@ -47,15 +49,11 @@
 | `id`         | integer   | not null, primary key |
 | `title`      | string    |                       |
 | `details`    | string    |                       |
-| `link`       | string    | not null              |
-| `user_id`    | integer   | not null, indexed     |
-| `board_id`   | integer   | not null, indexed     |
+| `link_url`   | string    | not null              |
+| `lat`        | decimal   |                       |
+| `lng`        | decimal   | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
-* index on `user_id`
-* index on `board_id`
-* `user_id` reference to `users`
-* `board_id` reference to `boards`
 
 ## boards_pins
 | column name  | data type | details               |
