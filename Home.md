@@ -1,5 +1,5 @@
 Welcome to the pinTravel wiki!
-pinTravel Live
+[pinTravel Live](https://pintravel.herokuapp.com/)
 * [MVP List](MVP-List)
 * [Schema](Database-Schema)
 * [Sample State](Sample-State)
